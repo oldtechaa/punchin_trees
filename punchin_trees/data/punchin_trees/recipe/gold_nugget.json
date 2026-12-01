@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "show_notification": true,
+  "category": "blocks",
+  "ingredient": "minecraft:magma_block",
+  "result": {
+    "id": "minecraft:gold_nugget",
+    "count": 6
+  },
+  "experience": 9,
+  "cookingtime": 40
+}

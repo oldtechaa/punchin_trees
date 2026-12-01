@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "show_notification": true,
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bone_block"
+  ],
+  "result": {
+    "id": "minecraft:bone",
+    "count": 3
+  }
+}

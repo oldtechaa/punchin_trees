@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": true,
+  "category": "equipment",
+  "pattern": [
+    "111",
+    "232",
+    " 2 "
+  ],
+  "key": {
+    "1": "minecraft:prismarine_shard",
+    "2": "minecraft:diamond",
+    "3": "minecraft:heart_of_the_sea"
+  },
+  "result": {
+    "id": "minecraft:trident",
+    "count": 1
+  }
+}

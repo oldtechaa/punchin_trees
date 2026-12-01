@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": true,
+  "category": "misc",
+  "pattern": [
+    " 1 ",
+    "222",
+    "222"
+  ],
+  "key": {
+    "1": "#minecraft:stone_tool_materials",
+    "2": "minecraft:bone_meal"
+  },
+  "result": {
+    "id": "minecraft:coal",
+    "count": 1
+  }
+}

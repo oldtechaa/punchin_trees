@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "show_notification": true,
+  "category": "blocks",
+  "ingredient": "minecraft:pointed_dripstone",
+  "result": {
+    "id": "minecraft:copper_nugget",
+    "count": 3
+  },
+  "experience": 3,
+  "cookingtime": 300
+}

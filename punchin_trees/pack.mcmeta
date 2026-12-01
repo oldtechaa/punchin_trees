@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Custom datapack for Punchin Trees world",
+    "min_format": [
+      121,
+      1
+    ],
+    "max_format": 121
+  }
+}
